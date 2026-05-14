@@ -1,0 +1,22 @@
+{
+  "input_dir": "salida_nba_v2",
+  "output_dir": "nba_cleaned_v2",
+  "rows": {
+    "clean_games": 915,
+    "clean_player_boxscores": 23774,
+    "clean_play_by_play": 444615,
+    "clean_recaps": 915,
+    "recap_paragraphs": 6176,
+    "players": 557,
+    "teams": 30
+  },
+  "files": [
+    "clean_games.csv",
+    "clean_player_boxscores.csv",
+    "clean_play_by_play.csv",
+    "clean_recaps.csv",
+    "recap_paragraphs.csv",
+    "players.csv",
+    "teams.csv"
+  ]
+}
